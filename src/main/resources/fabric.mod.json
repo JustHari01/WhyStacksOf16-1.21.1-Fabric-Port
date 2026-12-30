@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "wso16",
+  "version": "1.2.0+1.21.1-unofficial.1",
+  "name": "Why Stacks of 16? (UNOFFICIAL)",
+  "description": "Raise default item stack limits of 16 to 64.",
+  "authors": [
+    "LaidBackSloth"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/WhyStacksOf16-1.21.1-Fabric-Port"
+  },
+  "license": "MIT",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.laidbacksloth.wso16.WhyStacksOf16"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": ">=0.116.6"
+  },
+  "contributors": [
+    "JustHari01"
+  ]
+}
