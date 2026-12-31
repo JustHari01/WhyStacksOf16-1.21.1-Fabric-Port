@@ -8,4 +8,3 @@ Use matching installs on clients and servers with Java 21, Fabric Loader 0.16.14
 
 Build with JDK 21 and Gradle 8.14.3 using `gradle build`. The remapped mod is in build/libs.
 
-AI tools assisted with porting, testing and documentation.
